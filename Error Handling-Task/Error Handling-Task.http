@@ -1,0 +1,6 @@
+@Error_Handling_Task_HostAddress = http://localhost:5231
+
+GET {{Error_Handling_Task_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
